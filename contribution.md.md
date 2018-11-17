@@ -1,0 +1,1 @@
+This page contains necessary information to get started with contribution
