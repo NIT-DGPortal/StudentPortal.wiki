@@ -1,0 +1,1 @@
+We aim to create a easy-to-use realistic student portal with the most modern features on board.
