@@ -1,4 +1,4 @@
-> `Welcome to the StudentPortal wiki! It's great to have you here`
+> **`Welcome to the StudentPortal wiki! It's great to have you here`**
 <p align="center">
   <a href="https://github.com/monsij/ho1/blob/master/pro1/badge.png">
     <img src="https://github.com/monsij/ho1/blob/master/pro1/badge.png"
