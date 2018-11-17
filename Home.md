@@ -1,4 +1,4 @@
-Welcome to the StudentPortal wiki! It's great to have you here
+> `Welcome to the StudentPortal wiki! It's great to have you here`
 <p align="center">
   <a href="https://github.com/monsij/ho1/blob/master/pro1/badge.png">
     <img src="https://github.com/monsij/ho1/blob/master/pro1/badge.png"
@@ -6,6 +6,9 @@ Welcome to the StudentPortal wiki! It's great to have you here
   </a>
   <h4 align="center">An Django based web-app exclusively for NIT Durgapur</h4>
 </p>
+
+***
+
 <p align="center">
   <a href="#key-features">Key Features</a> •
   <a href="#how-to-use">How To Use</a> •
