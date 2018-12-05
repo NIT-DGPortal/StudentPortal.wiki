@@ -1,4 +1,4 @@
-![StudentPortal image](https://github.com/monsij/ho1/blob/master/pro1/badge.png)
+![StudentPortal image](https://educatorclips.com/images/look_here.jpg)
 Student Portal
 
 - [Home](https://github.com/monsij/StudentPortal/wiki)
