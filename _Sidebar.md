@@ -1,5 +1,5 @@
 ![StudentPortal image](https://educatorclips.com/images/look_here.jpg)
-Student Portal
+**Student Portal**
 
 - [Home](https://github.com/monsij/StudentPortal/wiki)
 - [Vision](https://github.com/monsij/StudentPortal/wiki/Vision)
